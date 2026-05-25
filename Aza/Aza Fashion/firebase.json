@@ -1,0 +1,29 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "aza-fashion",
+          "appId": "1:653400240315:android:63ec367bef3d17cf7d399e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "aza-fashion",
+          "configurations": {
+            "android": "1:653400240315:android:63ec367bef3d17cf7d399e",
+            "ios": "1:653400240315:ios:e1823a861c83ff827d399e",
+            "macos": "1:653400240315:ios:e1823a861c83ff827d399e",
+            "web": "1:653400240315:web:325f5f743f44e3137d399e",
+            "windows": "1:653400240315:web:3ad97ba8a8dea2d77d399e"
+          }
+        }
+      }
+    }
+  }
+}

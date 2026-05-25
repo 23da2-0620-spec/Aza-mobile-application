@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653400240315",
+    "project_id": "aza-fashion",
+    "storage_bucket": "aza-fashion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653400240315:android:63ec367bef3d17cf7d399e",
+        "android_client_info": {
+          "package_name": "com.azastores.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgaTp9P98bcWLclLAnA77-HxEIMiCjtqU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
